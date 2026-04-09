@@ -1,0 +1,18 @@
+<alert>
+<date>1774454432</date>
+<title>Note d’alerte – Ciblage des messageries instantanées (20 mars 2026)</title>
+<link>https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-003/</link>
+<description>Les travaux conjoints des services membres du **Centre de Coordination des Crises Cyber (C4)** ont permis d’identifier une recrudescence de campagnes d’attaques ciblant les comptes de messagerie instantanées. Ces campagnes ciblent particulièrement les secteurs régaliens (personnalités politiques,...</description>
+</alert>
+<alert>
+<date>1775031303</date>
+<title>Vulnérabilité dans F5 BIG-IP Access Policy Manager (31 mars 2026)</title>
+<link>https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-004/</link>
+<description>Le 15 octobre 2025, F5 a publié un avis de sécurité concernant entre autres la vulnérabilité CVE-2025-53521. Celle-ci affecte BIG-IP APM et permet à un attaquant non authentifié d'exécuter du code à distance. Le 29 mars 2026, l'éditeur indique que cette vulnérabilité est exploitée activement. Le...</description>
+</alert>
+<alert>
+<date>1775231710</date>
+<title></title>
+<link></link>
+<description></description>
+</alert>
